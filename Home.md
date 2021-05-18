@@ -1,8 +1,8 @@
 # Assumptions
 
 1. Originals are stored on a [remote disk](https://github.com/culmat/photo/wiki/Remote-disk) accessible via standard customer network ( WiFi / internet --> reasonable speed)
-1. All meta information is also stored in the remote location separated from the originals
-1. The remote storage uses plain folders and files
+1. All meta information is also stored in the remote disk separated from the originals
+1. The remote disk uses plain folders and files
 1. Originals are never overwritten. Derivatives are stored as meta data
 1. Several users share the same remote disk 
 1. The import includes a local screening before sending originals and derivatives to the remote disk

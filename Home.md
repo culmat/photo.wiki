@@ -5,7 +5,7 @@
 1. The remote disk uses plain folders and files
 1. Originals are never overwritten. Derivatives are stored as meta data
 1. Several users share the same remote disk 
-1. The import includes a local screening before sending originals and derivatives to the remote disk
+1. The [import](https://github.com/culmat/photo/wiki/Import) includes a local screening before sending originals and derivatives to the remote disk
 1. Meta data is embedded as much as possible in the original image file
 1. Local disks are used for speed but must only contain redundant cache data
 1. Make users understand how it works
